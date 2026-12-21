@@ -5,7 +5,7 @@ ENTRY = (
     "accords apart 48 hours, then marry them so coffee stays awake over vanilla.\n"
     "Bright accord: almond 0.6 g, coffee 0.9 g, tuberose 1.2 g, jasmine sambac 1.0 g. "
     "Warm accord: tonka bean 0.8 g, cacao 0.7 g, vanilla 0.8 g. "
-    "Carrier: 24.0 g perfumer's alcohol (190-proof ethanol). Concentrate totals 6.0 g.\n"
+    "Carrier: 24.0 g perfumer's alcohol. Concentrate 6.0 g.\n"
     "Steps: weigh each accord into a clean glass vial (0.01 g scale), add 6 g alcohol each, cap, "
     "shake 30 seconds. Rest 48 hours dark, shaking daily. Pour both into a 30 ml amber spray "
     "bottle, add last 12 g alcohol, cap, roll gently. Label date + contents.\n"
